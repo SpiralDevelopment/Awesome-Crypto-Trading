@@ -163,6 +163,7 @@ Play with trading simulators where you can engage with the market and practice y
 
 ## Market Screeners
 
+ * [Bloopa](https://bloopa.net) - Free live crypto bubble chart of the top 1,000 coins with 60-second refresh, plus token unlocks and staking comparison.
  * [Crypto Screener by Wallmine](https://wallmine.com/cryptocurrency-screener?d=d&o=m) - Cryptocurrency Screener that offers several metrics and filters.
  * [Tradingview Crypto Screener](https://www.tradingview.com/crypto-screener/) - Filter out assets based on their performance and other technical metrics. 
 
