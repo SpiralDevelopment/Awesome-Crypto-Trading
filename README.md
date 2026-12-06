@@ -220,6 +220,7 @@ Play with trading simulators where you can engage with the market and practice y
 ## Backtesters
  * [Backtrader](https://github.com/mementum/backtrader) - Python backtesting library for trading strategies.
  * [Catalyst](https://github.com/enigmampc/catalyst) - Python library to backtest trading strategies.
+ * [Fera Terra](https://github.com/FeraTerra/hyperliquid-backtest-sim) - Local C++23 L3 FIFO order-book simulator and 0x wallet execution audit for crypto trading bots.
  * [Lean](https://github.com/QuantConnect/Lean) - Algorithmic trading engine built for strategy research, backtesting and live trading. 
  * [Quantconnect](https://www.quantconnect.com/) - Code, backtest, and deploy automated trading strategies.
  * [Quantopian](https://www.quantopian.com/home) - Platform for developing and backtesting trading algorithms with Python.
