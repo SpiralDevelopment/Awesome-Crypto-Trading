@@ -104,6 +104,7 @@
 
  * [Coinigy](https://www.coinigy.com/) - Charting and trading platform listing more cryptocurrency exchanges in comparison with others mentioned here. But, it does not allow for the sharing of trading ideas within its system.
  * [Cryptowat.ch](https://cryptowat.ch/) - Charting and trading platform owned by Kraken and is exclusively designed for bitcoin and altcoin traders.
+ * [MultiVibeCharts](https://www.multivibecharts.xyz/crypto-multi-charts) - Free browser multi-chart: up to 36 live crypto charts on one screen from 10 exchanges, with indicators, a heatmap and a scanner. No sign-up.
  * [Tradingview](https://www.tradingview.com/) - Biggest charting and trading platform and social network with traders sharing trading ideas.
 
 ## Trading Simulators
