@@ -176,6 +176,7 @@ Play with trading simulators where you can engage with the market and practice y
  * [Skew](https://skew.com/) - Real-time data analytics for Bitcoin and Ether derivatives: Options, Futures and Perpetual Swaps.
  * [Santiment](https://app.santiment.net/) - Analytics platform for cryptocurrencies, sourcing on-chain, social and development information.
  * [Woobull Charts](http://charts.woobull.com/) - Various price models for Bitcoin.
+* [Holosol Verifiable x402 Arena & FTL](https://holosol.xyz/api/x402/arena) - Real-time 37-DEX Solana LP fee/yield analytics (`https://ftl.holosol.xyz/mcp`), 14-chain sovereign SuperRPC (`https://holosol.xyz/mcp`), 10-origin verifiable on-chain EV/Kelly scoreboard, and live Token-2022 `x402` v2 settlement (`doublemint` v2 `HKiSnPXaozmjKS3LavS4ic6w5JghC15gQKX7RYAwC24V`) with zero API keys.
 
 ## Automate Your Trading
 
