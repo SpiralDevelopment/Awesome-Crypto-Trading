@@ -215,6 +215,7 @@ Play with trading simulators where you can engage with the market and practice y
  * [Bitcoin Arbitrage](https://github.com/maxme/bitcoin-arbitrage) - Bitcoin arbitrage opportunity detector.
  * [Binance Triangle Arbitrage](https://github.com/bmino/binance-triangle-arbitrage) - Detects arbitrage opportunities in Binance with triangle arbitrage.
  * [Blackbird](https://github.com/butor/blackbird) - Blackbird Bitcoin Arbitrage: a long/short market-neutral strategy.
+ * [Coin Arbitrage Bot](https://coinarbitragebot.com/) - Web dashboard for comparing cryptocurrency prices and indicative arbitrage spreads across exchanges.
  * [Peregrine](https://github.com/wardbradt/peregrine) - Detects arbitrage opportunities across 131 cryptocurrency exchanges in 50 countries.
 
 ## Backtesters
