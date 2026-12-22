@@ -228,6 +228,7 @@ Play with trading simulators where you can engage with the market and practice y
 ## API and Datasets
 
 ### API
+ * [bytx](https://github.com/byttrade-org/bytx) - Typed async Python SDK built on CCXT for spot and perpetual futures on Binance, Bybit, OKX, BingX, Hyperliquid, KuCoin and Bitget (source-available license).
  * [CCXT](https://github.com/ccxt/ccxt) - A JavaScript / Python / PHP cryptocurrency trading unified API interface.
  * [CoinAPI](https://www.coinapi.io/) - Cryptocurrency data API solely focused on providing price and market data.
  * [CoinGecko](https://www.coingecko.com/en/api) - CoinGecko provides both market and non-market data such as development & social community statistics, events and on-chain metrics.
