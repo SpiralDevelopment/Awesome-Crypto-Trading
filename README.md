@@ -113,6 +113,7 @@ Play with trading simulators where you can engage with the market and practice y
  * [Altcoinfantasy](https://www.altcoinfantasy.com/)
  * [Bitcoinflip](https://bitcoinflip.app/)
  * [Cryptoparrot](https://cryptoparrot.com/)
+ * [FbatchEx](https://pilot.fbatchex.com) - BTC/USDT pilot exchange with test money only and one clearing price per half-second batch.
 
 # Fundamental Analysis (FA)
 
