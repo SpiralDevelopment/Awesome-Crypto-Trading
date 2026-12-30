@@ -113,6 +113,7 @@ Play with trading simulators where you can engage with the market and practice y
  * [Altcoinfantasy](https://www.altcoinfantasy.com/)
  * [Bitcoinflip](https://bitcoinflip.app/)
  * [Cryptoparrot](https://cryptoparrot.com/)
+ * [OptionSandbox](https://optionsandbox.com/) - Free crypto options strategy simulator with live option chains, payoff charts, Greeks and no-signup calculators.
 
 # Fundamental Analysis (FA)
 
